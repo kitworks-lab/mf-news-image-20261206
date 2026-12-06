@@ -1,5 +1,10 @@
 # Sunday World Dispatch — 6 December 2026
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/kitworks-lab/mf-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/kitworks-lab/mf-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+
 Competition entry for [make.fun: Sum up 6 December's world news in one image](https://make.fun/bounty/news-image-20261206) (`news-image-20261206`).
 
 ## Overview
